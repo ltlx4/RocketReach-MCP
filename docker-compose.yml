@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  rocketreach-mcp:
+    build: .
+    container_name: rocketreach-mcp1
+    environment:
+      - ROCKETREACH_API_KEY=${ROCKETREACH_API_KEY}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # Mount for config if needed
+      - ./logs:/app/logs:rw
+    restart: unless-stopped
+    stdin_open: true  # Required for stdio transport
+    tty: true
+    # For HTTP/SSE transport (optional - uncomment if needed)
+    # ports:
+    #   - "8000:8000"
+    # command: python rocketreach_mcp.py --transport sse --port 8000
