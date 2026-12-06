@@ -17,8 +17,8 @@ An [MCP](https://modelcontextprotocol.io/) server that exposes the [RocketReach]
 ## Setup (run inside WSL)
 
 ```bash
-git clone https://github.com/<your-org>/rocketreach-mcp.git
-cd rocketreach-mcp
+git clone https://github.com/ltlx4/RocketReach-MCP.git
+cd RocketReach-MCP
 cp .env.example .env          # then edit .env and paste your real key
 docker compose up -d --build
 ```
